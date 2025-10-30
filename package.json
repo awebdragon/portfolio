@@ -9,6 +9,6 @@
   "scripts": {
     "dev": "npx @tailwindcss/cli -i ./css/main.css -o ./css/tail-output.css --watch",
     "build": "npx @tailwindcss/cli -i ./css/main.css -o ./css/tail-output.css --minify",
-    "deploy": "npm run build && npx gh-pages -d ."
+    "deploy": "npm run build && gh-pages -d /public"
   }
 }
