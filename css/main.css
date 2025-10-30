@@ -1,0 +1,4 @@
+@import "tailwindcss";
+/* 
+npx @tailwindcss/cli -i ./css/main.css -o ./css/tail-output.css --watch
+*/
