@@ -7,8 +7,8 @@
     "gh-pages": "^6.3.0"
   },
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./css/main.css -o ./css/tail-output.css --watch",
-    "build": "npx @tailwindcss/cli -i ./css/main.css -o ./css/tail-output.css --minify",
-    "deploy": "npm run build && gh-pages -d /public"
+    "dev": "npx @tailwindcss/cli -i ./public/css/main.css -o ./public/css/tail-output.css --watch",
+    "build": "npx @tailwindcss/cli -i ./public/css/main.css -o ./public/css/tail-output.css --minify",
+    "deploy": "npm run build && powershell -NoProfile -Command \"git subtree split --prefix public -b gh-pages; git push origin gh-pages --force; git branch -D gh-pages\""
   }
 }
