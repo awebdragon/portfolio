@@ -2,3 +2,26 @@
 /* 
 npx @tailwindcss/cli -i ./css/main.css -o ./css/tail-output.css --watch
 */
+
+@theme {
+  --color-text-base: #4d3861;
+  --color-text-inverse: #fff;
+
+  --color-primary: #4d3861;
+
+  --color-secondary: #750adb;
+  --color-secondary-dark: #4C068D;
+}
+
+@layer components {
+  .hero{}
+
+  .section{}
+
+  .project-card{}
+
+  .footer{}
+
+  .btn{}
+}
+

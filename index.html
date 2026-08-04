@@ -4,11 +4,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="./css/tail-output.css" rel="stylesheet">
+    <link rel="icon" href="./assets/favicon.ico" type="icon">
   </head>
 
   <header></header>
   
-  <body>
-    <h1 class="text-3xl font-bold underline">Hello world!</h1>
+  <body class="main-body p-6 text-text-base">
+    <div class="container max-w-6xl mx-auto">
+      <h1 class="text-3xl font-bold text-center">Aodhan Walker | Portfolio</h1>
+
+      <div class="my-12"><a class="text-secondary hover:text-secondary-dark underline" href="https://github.com/awebdragon">Explore files on GitHub, if you like</a></div>
+  
+      <div class="project-card-group my-12 mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+        <div class="rounded-md border-2 border-primary shadow-lg/12 shadow-primary">
+          <div class="px-6 pt-8 pb-6 bg-primary text-text-inverse">
+            <h2 class="font-bold text-xl mb-0">National Flood Insurance Program: Component Library</h2>
+          </div>
+          <div class="flex flex-col justify-between h-100 px-6 pt-6 pb-8 text-text-base">
+            <p>
+              Repo I helped build most of for housing the components we designed for handoff to the National Flood Insurance Program's developers to implement during a multi-site rebuild project. Based on a fork of USWDS Design System. 2024/2025
+            </p>
+            <p class="mt-3">Note: when opening new pages or previews within Storybook, please refresh the page once - some JS-based layouts or interactions might be wonky until you do this.</p>
+            <div class="mt-6 flex flex-row flex-wrap justify-center"><a class="inline-flex flex-row items-center justify-center bg-secondary hover:bg-secondary-dark text-white font-bold py-2 px-4 rounded" href="https://awebdragon.github.io/portfolio--NFIP-Storybook-Components/?path=/story/nfip-design-tokens-colors--colors">View<span class="sr-only">&nbsp;the component library</span></a></div>
+          </div>
+        </div>
+
+        <div class="rounded-md border-2 border-primary shadow-lg/12 shadow-primary">
+          <div class="px-6 pt-8 pb-6 bg-primary text-text-inverse">
+            <h2 class="font-bold text-xl mb-0">Swimlane, BPMN, and DFD Diagramming</h2>
+          </div>
+          <div class="flex flex-col justify-between h-100 px-6 pt-6 pb-8 text-text-base">
+            <p>
+              Learning diagramming by taking real NFIP projects and turning them into swimlane, BPMN, and DFD models.
+            </p>
+            <div class="mt-6 flex flex-row flex-wrap justify-center"><a class="inline-flex flex-row items-center justify-center bg-secondary hover:bg-secondary-dark text-white font-bold py-2 px-4 rounded" href="./diagramming">View<span class="sr-only">&nbsp;the diagram screenshots</span></a></div>
+          </div>
+        </div>
+
+        <div class="rounded-md border-2 border-primary shadow-lg/12 shadow-primary">
+          <div class="px-6 pt-8 pb-6 bg-primary text-text-inverse">
+            <h2 class="font-bold text-xl mb-0">PowerBI + SQL Sample Dashboards</h2>
+          </div>
+          <div class="flex flex-col justify-between h-100 px-6 pt-6 pb-8 text-text-base">
+            <p>
+              Learning BI dashboards and SQL querying. Exploring building BI dashboards in PowerBI, using CSV and then progressing into PostGres SQL queries.
+            </p>
+            <div class="mt-6 flex flex-row flex-wrap justify-center"><a class="inline-flex flex-row items-center justify-center bg-secondary hover:bg-secondary-dark text-white font-bold py-2 px-4 rounded" href="./bi-dashboards">View<span class="sr-only">&nbsp;the dashboard screenshots</span></a></div>
+          </div>
+        </div>
+
+        <div class="rounded-md border-2 border-primary shadow-lg/12 shadow-primary">
+          <div class="px-6 pt-8 pb-6 bg-primary text-text-inverse">
+            <h2 class="font-bold text-xl mb-0">NFIP: Risk Index Zip Code Lookup Tool</h2>
+          </div>
+          <div class="flex flex-col justify-between h-100 px-6 pt-6 pb-8 text-text-base">
+            <p>
+              Part of a project I helped with for the National Flood Insurance Program, for a tool that lets users input their zipcode and discover their general flood-related risk, based on NRI's API. Translates census tracts into zip codes as accurately as possible, with some wiggle room since the two don't overlap cleanly.
+            </p>
+            <div class="mt-6 flex flex-row flex-wrap justify-center"><a class="inline-flex flex-row items-center justify-center bg-secondary hover:bg-secondary-dark text-white font-bold py-2 px-4 rounded" href="https://awebdragon.github.io/Portfolio--NFIP-NRI-Demo/">View<span class="sr-only">&nbsp;the flood risk by zip code lookup tool</span></a></div>
+          </div>
+        </div>
+
+        <div class="rounded-md border-2 border-primary shadow-lg/12 shadow-primary">
+          <div class="px-6 pt-8 pb-6 bg-primary text-text-inverse">
+            <h2 class="font-bold text-xl mb-0">Just for Fun:<br>A Game of Snake 🐍</h2>
+          </div>
+          <div class="flex flex-col justify-between h-100 px-6 pt-6 pb-8 text-text-base">
+            <p>
+              A dive into learning React <em>and</em> making games at the same time. Recreates the classic Snake - eat apples, grow longer, don't bite your own tail or you lose - in a self-laying mode based on some math and eventually a Hamiltonian grid, or you can play manually.
+            </p>
+            <div class="mt-6 flex flex-row flex-wrap justify-center"><a class="inline-flex flex-row items-center justify-center bg-secondary hover:bg-secondary-dark text-white font-bold py-2 px-4 rounded" href="https://awebdragon.github.io/react-snake/">View<span class="sr-only">&nbsp;the self-playing snake</span></a></div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
   </body>
 </html>
